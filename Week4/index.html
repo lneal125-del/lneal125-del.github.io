@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Magic Cards</title>
+    <style>
+    html {
+    font-size: 16px;
+    }
+    .sti {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #181676;
+    padding: 1rem 0;
+    }
+    .sti a {
+    background-color: #a96a5e;
+    color: white;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1rem;
+    }
+    .sti a:hover {
+    background-color: #c2ae15;
+    }
+    .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    }
+    .grid-item {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+    }
+    .card {
+    width: 500px;
+    height: 750px;
+    background-color: rgb(82, 142, 45);
+    padding: 36px;
+    border-radius: 12px;
+    box-sizing: border-box;
+    box-shadow: 0 8px 24px rgba(17, 17, 17, 0.832);
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr;
+    }
+    .card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    margin-bottom: 12px;
+    }
+    .card h1 {
+    font-family: 'Playfair Display', sans-serif;
+    color: #181676;
+    font-size: 2rem;
+    }
+    .card p {
+    font-size: 1rem;
+    }
+    .card li {
+    font-size: 1rem;
+    }
+    .card .button {
+    display: inline-block;
+    background-color: #a96a5e;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 1rem;
+    }
+
+    .card .button:hover {
+    background-color: #c2ae15;
+    }
+
+    @media (max-width: 720px) {
+    html {
+    font-size: 12px;
+    }
+    .grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding: 0;
+    }
+    .grid-item {
+    min-height: 100vh;
+    }
+    .card {
+    width: 100%;
+    height: 100vh;
+    border-radius: 0;
+    }
+    }
+
+    </style>
+</head>
+<body>
+<div class="sti">
+    <a href="#nap">nap</a>
+    <a href="#rain">rain</a>
+    <a href="#bath">bath</a>
+    <a href="#speed">speed</a>
+</div>
+<div class="grid">
+    <div class="grid-item" id="nap">
+        <div class="card">
+            <img src="Nap.JPG"/>
+            <div>
+            <h1>Nap Time</h1>
+            <p>Put yourself and target to sleep for 1d4 turns. Summon a projection of yourself until you awake that:</p>
+            <ul>
+            <li>Can cast your two lowest level spells</li>
+            <li>Deals half damage</li>
+            <li>Has 1d6 hp</li>
+            </ul>
+            <a href="https://www.youtube.com/watch?v=BPFbmMVdJRE" class="button" target="_blank">ZZZZZ</a>
+            </div>
+        </div>
+    </div>
+    <div class="grid-item" id="rain">
+        <div class="card">
+            <img src="Rain.JPG"/>
+            <div>
+            <h1>The Rain</h1>
+            <p>The rain comes down, choose one:</p>
+            <ul>
+            <li>All units have their movement slowed by 1 for 3 turns</li>
+            <li>Gain 1 movement speed for 4 turns</li>
+            <li>Summon a water elemental with 1d4 hp</li>
+            </ul>
+            <a href="https://www.youtube.com/watch?v=eTeD8DAta4c" class="button" target="_blank">Swish</a>
+            </div>
+        </div>
+    </div>
+    <div class="grid-item" id="bath">
+        <div class="card">
+            <img src="Bath.JPG"/>
+            <div>
+            <h1>Bath Time</h1>
+            <p>It's bath time. all units must stop what they are doing and take a bath!</p>
+            <ul>
+            <li>No more spell may be cast this turn cycle</li>
+            <li>Unclean enemies do no damage</li>
+            <li>Take a bath</li>
+            </ul>
+            <a href="https://www.youtube.com/watch?v=5RbrXH6E4OY" class="button" target="_blank">Blub Blub</a>
+            </div>
+        </div>
+    </div>
+    <div class="grid-item" id="speed">
+        <div class="card">
+            <img src="Speed.JPG"/>
+            <div>
+            <h1>Speeeeeeed</h1>
+            <p>Give yourself and/or your party a massive speed boost. Choose one:</p>
+            <ul>
+            <li>You gain 3 movement speed for 4 turns</li>
+            <li>You and your party members gain 1 movement speed for 3 turns</li>
+            </ul>
+            <a href="https://www.youtube.com/watch?v=2bN4huXdjWE" class="button" target="_blank">Coldplay</a>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
